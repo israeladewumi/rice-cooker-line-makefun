@@ -4,7 +4,7 @@ import { join } from "node:path";
 // One line in the rice cooker's voice, after years on the counter.
 const entryParts = [
   "Six years of guessed water, midnight meals eaten standing up, ",
-  "and I still keep your rice warm.",
+  "and a burnt bottom scraped in secret, and I still keep it warm for you.",
 ];
 const entry = entryParts.join("");
 
